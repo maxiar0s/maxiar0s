@@ -19,7 +19,7 @@ My focus is on integrating AI into real engineering workflows — building syste
 
 ### 💻 Languages
 
-![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square)
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-2563EB?style=flat-square&logo=rust&logoColor=white)
 
 ### 🤖 AI Engineering
 
