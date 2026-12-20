@@ -27,7 +27,7 @@ My focus is on integrating AI into real engineering workflows — building syste
 
 ### ⚙️ Backend
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0369A1?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0369A1?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-0369A1?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-0369A1?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0369A1?style=flat-square&logo=springboot&logoColor=white) ![WildFly](https://img.shields.io/badge/WildFly-0369A1?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-0369A1?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0369A1?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-0369A1?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0369A1?style=flat-square&logo=springboot&logoColor=white) ![WildFly](https://img.shields.io/badge/WildFly-0369A1?style=flat-square)
 
 ### 🎨 Frontend
 
